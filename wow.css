@@ -81,3 +81,5 @@ th{font-size:.8rem}.kicker,.heading label,.contact label,.project-label{font-siz
 .hero h1{font-size:clamp(2.8rem,4.8vw,4.6rem)}
 .portrait{width:270px;height:340px}.float-note{left:4%;bottom:40px}
 .photo{object-position:50% 28%}
+/* header must stay above page content so its buttons stay clickable */
+.header{position:sticky;top:0;z-index:500}main{z-index:1}.footer{z-index:1}
