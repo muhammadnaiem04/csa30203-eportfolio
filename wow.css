@@ -1,3 +1,4 @@
+/* ===== WOW LAYER: loads after style.css ===== */
 :root{--cy:#4ff0ff;--vi:#9a7aff;--gr:#3dffa8;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace}
 body{background:#03060f;position:relative}
 #bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
@@ -82,3 +83,16 @@ th{font-size:.8rem}.kicker,.heading label,.contact label,.project-label{font-siz
 .photo{object-position:50% 28%}
 /* header must stay above page content so its buttons stay clickable */
 .header{position:sticky;top:0;z-index:500}main{z-index:1}.footer{z-index:1}
+/* section picture banners */
+.sec-pic{margin:0 0 30px!important;padding:0;border-radius:16px;overflow:hidden}.sec-pic img{height:240px;object-fit:cover;border-radius:16px}.sec-pic figcaption{display:none}.sec-pic.empty{min-height:110px}
+/* about card (reference layout) */
+.about-card{display:grid;grid-template-columns:250px 1fr;gap:34px;align-items:center;padding:30px;border-radius:22px;background:#070d1fb3;border:1px solid #7f9bff2e;backdrop-filter:blur(12px)}
+.about-photo{height:310px;border-radius:120px 120px 18px 18px;overflow:hidden;border:2px solid #ffffffcc;background:#1b245b}.about-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;display:block}
+.about-text{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:start}.hi{font-size:3rem;margin:0;line-height:1;color:#fff}
+.about-text p{font-size:.95rem;color:#c3cde2;margin:0 0 10px}.about-text .lead{font-size:1.15rem;font-weight:600;color:#fff}
+.pill{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:9px 26px 9px 18px;border:1px solid #fffa;border-radius:999px;font:500 .85rem var(--mono);color:#fff}.pill i{width:7px;height:7px;border-radius:50%;background:#fff;display:block}.pill i+i{margin-left:0}.pill i:last-of-type{margin-right:10px}
+.about-card+.two-col{margin-top:26px}
+.touch{display:grid;grid-template-columns:150px repeat(4,1fr);gap:12px;align-items:stretch;margin-top:26px}.touch h3{font-size:1.9rem;line-height:1.05;margin:0;align-self:center;color:#fff}
+.tile{display:grid;grid-template-columns:1fr auto;gap:6px 8px;align-items:center;padding:14px;border-radius:14px;background:#070d1fb3;border:1px solid #7f9bff2e;color:#fff;text-decoration:none;transition:.25s}.tile:hover{border-color:var(--cy);transform:translateY(-3px)}
+.tile em{font-style:normal;font-size:1.2rem}.tile hr{grid-column:1/-1;width:100%;border:0;border-top:1px solid #ffffff55;margin:4px 0}.tile span{grid-column:1/-1;font-size:.78rem;word-break:break-all;color:#cfd8ea}.ic{font:700 1.1rem var(--mono);border:2px solid currentColor;border-radius:5px;padding:0 5px}
+@media(max-width:900px){.about-card{grid-template-columns:1fr}.about-photo{width:230px;height:290px;margin:auto}.about-text{grid-template-columns:1fr}.touch{grid-template-columns:1fr 1fr}.touch h3{grid-column:1/-1}}
