@@ -78,3 +78,6 @@ th{font-size:.8rem}.kicker,.heading label,.contact label,.project-label{font-siz
 .dock{position:fixed;right:14px;bottom:14px;z-index:300;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.dock button{font:500 .78rem var(--mono);color:#cfeeff;background:#070d1fe6;border:1px solid #4ff0ff55;border-radius:8px;padding:8px 12px;cursor:pointer;backdrop-filter:blur(8px)}.dock button:hover,.dock button:focus-visible{border-color:var(--cy);outline:2px solid #4ff0ff66}.dock button[aria-pressed=false]{opacity:.6}
 .nofx *,.nofx *:before,.nofx *:after{animation:none!important}.nofx .glow{display:none}
 @media(max-width:900px){.slots,.reflect{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(2.8rem,4.8vw,4.6rem)}
+.portrait{width:270px;height:340px}.float-note{left:4%;bottom:40px}
+.photo{object-position:50% 28%}
