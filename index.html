@@ -9,6 +9,15 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="wow.css">
 <script>document.documentElement.classList.add("js")</script>
+ <style>
+#education{display:grid;grid-template-columns:minmax(220px,300px) 1fr;column-gap:44px;align-items:start}
+#education>:not(.sec-pic){grid-column:2}
+#education>.sec-pic{grid-column:1;grid-row:1/span 8;margin:0!important;position:sticky;top:115px;border:1px solid #4ff0ff55}
+#education>.sec-pic img{width:100%;height:auto;max-height:420px;object-fit:contain;border-radius:0;display:block}
+#education .heading{text-align:left}
+@media(min-width:901px){.touch{grid-template-columns:150px repeat(3,1fr)}}
+@media(max-width:800px){#education{display:block}#education>.sec-pic{position:static;max-width:320px;margin:0 auto 24px!important}}
+</style>
 </head>
 <body>
 <canvas id="bg" aria-hidden="true"></canvas><div class="glow" aria-hidden="true"></div>
@@ -28,9 +37,9 @@
   <div class="actions"><a class="btn primary" href="#about">Explore my portfolio ↗</a><a class="btn outline" href="#projects">View projects ↓</a></div>
  </div>
  <div class="hero-art">
-  <div class="halo"></div><div class="orbit o1"><span style="top:0;left:50%"><b>ESP32</b></span><span style="top:75%;left:93.3%"><b>MQTT</b></span><span style="top:75%;left:6.7%"><b>TLS</b></span></div><div class="orbit o2"></span></div></div>
-    <div class="float-note">● Learning by building</div>
- </div>
+  <div class="orbit o2"></div>
+<div class="float-note">● Learning by building</div>
+</div>
 </section>
 <div class="ribbon" aria-hidden="true"><div class="track"><span>ESP32</span><span>MQTT</span><span>TLS</span><span>Network Security</span><span>IoT</span><span>Laravel</span><span>PHP</span><span>Flutter</span><span>Firebase</span><span>MySQL</span><span>Arduino</span><span>Linux</span><span>Zero Trust</span><span>OWASP</span><span>NIST</span><span>ESP32</span><span>MQTT</span><span>TLS</span><span>Network Security</span><span>IoT</span><span>Laravel</span><span>PHP</span><span>Flutter</span><span>Firebase</span><span>MySQL</span><span>Arduino</span><span>Linux</span><span>Zero Trust</span><span>OWASP</span><span>NIST</span></div></div>
 
