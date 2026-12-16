@@ -122,3 +122,14 @@ th{font-size:.8rem}.kicker,.heading label,.contact label,.project-label{font-siz
 #education>.sec-pic img{width:100%;height:auto;max-height:420px;object-fit:contain;border-radius:0;display:block}
 #education .heading{text-align:left}
 @media(max-width:800px){#education{display:block}#education>.sec-pic{position:static;max-width:320px;margin:0 auto 24px!important}}
+.ev-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:34px 0}
+.ev-group h3{text-align:center;font-size:1.05rem;margin:0 0 16px;color:#fff;text-transform:uppercase;letter-spacing:.06em}
+.ev-tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ev{aspect-ratio:1;display:block;border-radius:20px;overflow:hidden;border:1px solid #4ff0ff33;background:#070d1f;transition:.25s}
+.ev img{width:100%;height:100%;object-fit:cover;display:block}
+.ev:hover{transform:translateY(-4px);border-color:#4ff0ff;box-shadow:0 10px 30px #4ff0ff22}
+.ev.empty{display:grid;place-items:center;border:1px dashed #ffb54788;background:#ffb5470a}
+.ev.empty img{display:none}
+.ev.empty:before{content:'📎 ' attr(data-f);font:500 .7rem 'JetBrains Mono',monospace;color:#ffd37a;padding:8px;text-align:center;word-break:break-all}
+.final .ev.empty,.hidedraft .ev.empty{display:none}
+@media(max-width:900px){.ev-gallery{grid-template-columns:1fr}}
